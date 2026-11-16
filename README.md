@@ -3,7 +3,8 @@
 Senior Cloud Architect & DevOps Engineer with 30+ years of hands-on experience bridging development, infrastructure, and automation. Always building, optimizing, and cleaning up complex solutions.
 
 **What I'm up to:**
-- 🔭 **Currently building:** [MyPorte.app](https://myporte.app) – Portfolio tracking & sharing platform for WordPress/FinTech.
+- 💡 **Currently building:** [gate2casa.app](https://gate2casa.app) - The switch for everything: my version of IKEA, Philips Hue, and Tapo.
+- 🛠️ **Just did:** [MyPorte.app](https://myporte.app) – Portfolio tracking & sharing platform for WordPress/FinTech.
 - 🛠️ **Working with:** Azure, AWS, Kubernetes, Docker, Terraform, Bicep, and GitHub Actions.
 - 💻 **Coding in:** Python, PowerShell, Bash, Node.js, PHP, Dart/Flutter & JavaScript.
 - 🌱 **Never stop learning:** Exploring modern cloud DevX, AI workflows, and advanced Flutter integrations.
